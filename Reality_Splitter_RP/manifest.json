@@ -1,0 +1,29 @@
+{
+ "format_version": 2,
+ "header": {
+  "name": "Reality Splitter v4.2.1 - Muramasa Void Katana",
+  "description": "Void katana with iai skills, reality rifts, sanity and an ultimate",
+  "uuid": "bdf11a75-a3dd-4b43-b7fb-bb11a6b2bc3e",
+  "version": [
+   4,
+   2,
+   1
+  ],
+  "min_engine_version": [
+   1,
+   26,
+   70
+  ]
+ },
+ "modules": [
+  {
+   "type": "resources",
+   "uuid": "278470ee-a3ac-4dcd-882f-1586300fb3f4",
+   "version": [
+    4,
+    2,
+    1
+   ]
+  }
+ ]
+}

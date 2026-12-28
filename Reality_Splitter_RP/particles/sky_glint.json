@@ -1,0 +1,60 @@
+{
+ "format_version": "1.10.0",
+ "particle_effect": {
+  "description": {
+   "identifier": "reality:sky_glint",
+   "basic_render_parameters": {
+    "material": "particles_add",
+    "texture": "textures/particle/glint"
+   }
+  },
+  "components": {
+   "minecraft:emitter_rate_instant": {
+    "num_particles": 1
+   },
+   "minecraft:emitter_lifetime_once": {
+    "active_time": 0.05
+   },
+   "minecraft:emitter_shape_point": {},
+   "minecraft:particle_lifetime_expression": {
+    "max_lifetime": 0.6
+   },
+   "minecraft:particle_appearance_billboard": {
+    "size": [
+     "v.size",
+     "v.size"
+    ],
+    "facing_camera_mode": "lookat_xyz",
+    "uv": {
+     "texture_width": 128,
+     "texture_height": 768,
+     "flipbook": {
+      "base_UV": [
+       0,
+       0
+      ],
+      "size_UV": [
+       128,
+       128
+      ],
+      "step_UV": [
+       0,
+       128
+      ],
+      "max_frame": 6,
+      "frames_per_second": 10,
+      "stretch_to_lifetime": true
+     }
+    }
+   },
+   "minecraft:particle_appearance_tinting": {
+    "color": [
+     0.95,
+     0.85,
+     1.0,
+     1.0
+    ]
+   }
+  }
+ }
+}

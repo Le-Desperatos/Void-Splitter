@@ -1,0 +1,33 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "reality:severed",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "void": "textures/entity/severed3d",
+    "violet": "textures/entity/severed3d_violet",
+    "white": "textures/entity/severed3d_white"
+   },
+   "geometry": {
+    "default": "geometry.reality_severed3d"
+   },
+   "animations": {
+    "face": "animation.reality.fx.severed",
+    "cut": "animation.reality.fx.severed3d"
+   },
+   "scripts": {
+    "animate": [
+     "face",
+     "cut"
+    ],
+    "scale": "q.property('reality:size')"
+   },
+   "render_controllers": [
+    "controller.render.reality_severed"
+   ]
+  }
+ }
+}

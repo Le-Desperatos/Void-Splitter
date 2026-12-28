@@ -1,0 +1,197 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:entity": {
+  "description": {
+   "identifier": "reality:primordial",
+   "is_spawnable": false,
+   "is_summonable": true,
+   "properties": {
+    "reality:act": {
+     "type": "int",
+     "range": [
+      0,
+      9
+     ],
+     "default": 1,
+     "client_sync": true
+    },
+    "reality:phase": {
+     "type": "int",
+     "range": [
+      1,
+      2
+     ],
+     "default": 1,
+     "client_sync": true
+    }
+   }
+  },
+  "component_groups": {
+   "reality:dormant": {
+    "minecraft:damage_sensor": {
+     "triggers": [
+      {
+       "cause": "all",
+       "deals_damage": "no"
+      }
+     ]
+    }
+   },
+   "reality:awake": {
+    "minecraft:damage_sensor": {
+     "triggers": [
+      {
+       "cause": "fall",
+       "deals_damage": "no"
+      },
+      {
+       "cause": "drowning",
+       "deals_damage": "no"
+      },
+      {
+       "cause": "suffocation",
+       "deals_damage": "no"
+      },
+      {
+       "cause": "lava",
+       "deals_damage": "no"
+      }
+     ]
+    },
+    "minecraft:behavior.hurt_by_target": {
+     "priority": 1
+    },
+    "minecraft:behavior.nearest_attackable_target": {
+     "priority": 2,
+     "must_see": false,
+     "entity_types": [
+      {
+       "filters": {
+        "test": "is_family",
+        "subject": "other",
+        "value": "player"
+       },
+       "max_dist": 48
+      }
+     ]
+    },
+    "minecraft:behavior.move_towards_target": {
+     "priority": 3,
+     "within_radius": 48,
+     "speed_multiplier": 1.0
+    },
+    "minecraft:behavior.random_stroll": {
+     "priority": 6,
+     "speed_multiplier": 0.6
+    },
+    "minecraft:behavior.look_at_player": {
+     "priority": 7,
+     "look_distance": 32,
+     "probability": 1.0
+    }
+   },
+   "reality:fury": {
+    "minecraft:movement": {
+     "value": 0.34
+    }
+   }
+  },
+  "components": {
+   "minecraft:type_family": {
+    "family": [
+     "reality_god",
+     "mob"
+    ]
+   },
+   "minecraft:health": {
+    "value": 300,
+    "max": 300
+   },
+   "minecraft:collision_box": {
+    "width": 0.8,
+    "height": 2.4
+   },
+   "minecraft:physics": {},
+   "minecraft:pushable": {
+    "is_pushable": false,
+    "is_pushable_by_piston": true
+   },
+   "minecraft:knockback_resistance": {
+    "value": 1.0
+   },
+   "minecraft:fire_immune": {},
+   "minecraft:persistent": {},
+   "minecraft:boss": {
+    "hud_range": 48,
+    "should_darken_sky": true
+   },
+   "minecraft:movement": {
+    "value": 0.28
+   },
+   "minecraft:movement.basic": {},
+   "minecraft:navigation.walk": {
+    "can_path_over_water": true,
+    "can_sink": false
+   },
+   "minecraft:jump.static": {},
+   "minecraft:can_climb": {},
+   "minecraft:follow_range": {
+    "value": 48,
+    "max": 48
+   },
+   "minecraft:breathable": {
+    "total_supply": 15,
+    "suffocate_time": 0,
+    "breathes_air": true,
+    "breathes_water": true
+   }
+  },
+  "events": {
+   "minecraft:entity_spawned": {
+    "add": {
+     "component_groups": [
+      "reality:dormant"
+     ]
+    }
+   },
+   "reality:sleep": {
+    "remove": {
+     "component_groups": [
+      "reality:awake",
+      "reality:fury"
+     ]
+    },
+    "add": {
+     "component_groups": [
+      "reality:dormant"
+     ]
+    }
+   },
+   "reality:wake": {
+    "remove": {
+     "component_groups": [
+      "reality:dormant"
+     ]
+    },
+    "add": {
+     "component_groups": [
+      "reality:awake"
+     ]
+    }
+   },
+   "reality:fury": {
+    "remove": {
+     "component_groups": [
+      "reality:dormant"
+     ]
+    },
+    "add": {
+     "component_groups": [
+      "reality:awake",
+      "reality:fury"
+     ]
+    }
+   }
+  }
+ }
+}

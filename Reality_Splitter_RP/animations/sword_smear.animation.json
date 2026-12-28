@@ -1,0 +1,1 @@
+{"format_version":"1.8.0","animations":{"animation.reality.sword.smear":{"loop":true,"bones":{"ghost1":{"scale":"v.smear","rotation":[-4,"4.0 * v.side","10.0 * v.side"]},"ghost2":{"scale":"v.smear","rotation":[-8,"8.0 * v.side","20.0 * v.side"]},"ghost3":{"scale":"v.smear","rotation":[-12,"12.0 * v.side","30.0 * v.side"]}}}}}

@@ -1,0 +1,1 @@
+{"format_version":"1.8.0","animations":{"animation.reality.sword.sheathed_tp":{"loop":true,"bones":{"sword":{"rotation":["125.5 + math.sin(v.age * 90.0) * 2.0 - v.charge * 57.0",6.8,2.2],"position":[0,0,0]}}}}}

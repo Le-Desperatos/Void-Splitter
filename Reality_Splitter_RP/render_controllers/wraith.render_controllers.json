@@ -1,0 +1,86 @@
+{
+ "format_version": "1.10.0",
+ "render_controllers": {
+  "controller.render.reality_wraith": {
+   "geometry": "Geometry.default",
+   "materials": [
+    {
+     "*": "Material.default"
+    }
+   ],
+   "textures": [
+    "Array.f[math.clamp(math.floor(math.max(3.0 - q.life_time * 9.0, (q.life_time / math.max(0.1, q.property('reality:life')) - 0.75) * 14.0)), 0.0, 3.0)]"
+   ],
+   "arrays": {
+    "textures": {
+     "Array.f": [
+      "Texture.f0",
+      "Texture.f1",
+      "Texture.f2",
+      "Texture.f3"
+     ]
+    }
+   },
+   "ignore_lighting": true,
+   "part_visibility": [
+    {
+     "*": "q.property('reality:seen')"
+    }
+   ]
+  },
+  "controller.render.reality_wraith_a": {
+   "geometry": "Geometry.a",
+   "materials": [
+    {
+     "*": "Material.glow"
+    }
+   ],
+   "textures": [
+    "Array.g[math.clamp(math.floor(math.max(3.0 - q.life_time * 9.0, (q.life_time / math.max(0.1, q.property('reality:life')) - 0.75) * 14.0)), 0.0, 3.0)]"
+   ],
+   "arrays": {
+    "textures": {
+     "Array.g": [
+      "Texture.g0",
+      "Texture.g1",
+      "Texture.g2",
+      "Texture.g3"
+     ]
+    }
+   },
+   "ignore_lighting": true,
+   "part_visibility": [
+    {
+     "*": "q.property('reality:seen')"
+    }
+   ]
+  },
+  "controller.render.reality_wraith_b": {
+   "geometry": "Geometry.b",
+   "materials": [
+    {
+     "*": "Material.glow"
+    }
+   ],
+   "textures": [
+    "Array.g[math.clamp(math.floor(math.max(3.0 - q.life_time * 9.0, (q.life_time / math.max(0.1, q.property('reality:life')) - 0.75) * 14.0)), 0.0, 3.0)]"
+   ],
+   "arrays": {
+    "textures": {
+     "Array.g": [
+      "Texture.g0",
+      "Texture.g1",
+      "Texture.g2",
+      "Texture.g3"
+     ]
+    }
+   },
+   "ignore_lighting": true,
+   "part_visibility": [
+    {
+     "*": "q.property('reality:seen')"
+    }
+   ]
+  }
+ }
+}

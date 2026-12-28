@@ -1,0 +1,12 @@
+{
+  "materials": {
+    "version": "1.0.0",
+    "reality_glow:entity_alphablend": {
+      "+states": [
+        "Blending",
+        "DisableDepthWrite",
+        "DisableAlphaWrite"
+      ]
+    }
+  }
+}

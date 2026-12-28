@@ -1,0 +1,45 @@
+{
+ "format_version": "1.10.0",
+ "render_controllers": {
+  "controller.render.reality_hip": {
+   "geometry": "Geometry.default",
+   "materials": [
+    {
+     "*": "Material.default"
+    }
+   ],
+   "textures": [
+    "Texture.default"
+   ],
+   "part_visibility": [
+    {
+     "*": false
+    },
+    {
+     "root": true
+    },
+    {
+     "sway": true
+    },
+    {
+     "grip": true
+    },
+    {
+     "hip": true
+    },
+    {
+     "hilt": true
+    },
+    {
+     "saya": true
+    },
+    {
+     "tsuka": true
+    },
+    {
+     "tsuka_blade": "v.age < 0.6"
+    }
+   ]
+  }
+ }
+}

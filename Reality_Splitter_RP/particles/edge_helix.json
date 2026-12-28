@@ -1,0 +1,58 @@
+{
+ "format_version": "1.10.0",
+ "particle_effect": {
+  "description": {
+   "identifier": "reality:edge_helix",
+   "basic_render_parameters": {
+    "material": "particles_add",
+    "texture": "textures/particle/edge_mote"
+   }
+  },
+  "components": {
+   "minecraft:emitter_rate_instant": {
+    "num_particles": 1
+   },
+   "minecraft:emitter_lifetime_once": {
+    "active_time": 0.05
+   },
+   "minecraft:emitter_shape_point": {},
+   "minecraft:particle_lifetime_expression": {
+    "max_lifetime": "v.life"
+   },
+   "minecraft:particle_motion_parametric": {
+    "relative_position": [
+     "v.rad * math.cos(v.a + 150 * v.particle_age)",
+     "v.h + 1.25 * v.particle_age",
+     "v.rad * math.sin(v.a + 150 * v.particle_age)"
+    ]
+   },
+   "minecraft:particle_appearance_billboard": {
+    "size": [
+     "v.size * (1.0 - v.particle_age / v.particle_lifetime)",
+     "v.size * (1.0 - v.particle_age / v.particle_lifetime)"
+    ],
+    "facing_camera_mode": "lookat_xyz",
+    "uv": {
+     "texture_width": 16,
+     "texture_height": 16,
+     "uv": [
+      0,
+      0
+     ],
+     "uv_size": [
+      16,
+      16
+     ]
+    }
+   },
+   "minecraft:particle_appearance_tinting": {
+    "color": [
+     "v.cr",
+     "v.cg",
+     "v.cb",
+     "v.al"
+    ]
+   }
+  }
+ }
+}

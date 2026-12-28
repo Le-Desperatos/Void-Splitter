@@ -1,0 +1,1 @@
+{"format_version":"1.8.0","animations":{"animation.reality.tear.face":{"loop":true,"bones":{"face":{"rotation":["q.rotation_to_camera(0)","q.rotation_to_camera(1) - q.body_y_rotation",0]},"tilt":{"rotation":[0,0,"q.property('reality:tilt')"]}}}}}

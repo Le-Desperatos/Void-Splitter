@@ -1,0 +1,1 @@
+{"format_version":"1.21.90","minecraft:item":{"description":{"identifier":"reality:saya_empty","menu_category":{"category":"none"}},"components":{"minecraft:icon":"reality_splitter_sheathed","minecraft:display_name":{"value":"Reality Splitter Saya"},"minecraft:max_stack_size":1,"minecraft:allow_off_hand":true}}}
